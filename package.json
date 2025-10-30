@@ -1,0 +1,30 @@
+{
+  "name": "prompt-optimizer-backend",
+  "version": "1.0.0",
+  "description": "AI-powered prompt optimization backend service",
+  "main": "simple-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node simple-server.js",
+    "dev": "node simple-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "prompt",
+    "optimization",
+    "deepseek",
+    "supabase"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.2",
+    "express": "^4.18.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
